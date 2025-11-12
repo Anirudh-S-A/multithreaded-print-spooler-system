@@ -1,0 +1,66 @@
+# =========================================
+# Build Artifacts and Binaries
+# =========================================
+*.out
+*.o
+*.so
+*.a
+*.exe
+*.elf
+*.bin
+*.log
+*.pid
+
+# Executables
+server_semaphore
+server_mutex
+admin_client
+user_client
+
+# =========================================
+# VSCode and IDE Settings
+# =========================================
+.vscode/
+.idea/
+*.code-workspace
+
+# =========================================
+# OS Generated Files
+# =========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux temporary files
+*~
+
+# =========================================
+# Backup / Temporary Files
+# =========================================
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# =========================================
+# Logs and Misc
+# =========================================
+*.log
+logs/
+*.err
+*.trace
+
+# =========================================
+# Build Directories
+# =========================================
+build/
+dist/
+bin/
+obj/
+out/
