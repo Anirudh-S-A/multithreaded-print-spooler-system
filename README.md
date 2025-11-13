@@ -277,6 +277,18 @@ Key takeaways:
 
 ---
 
-**End of Notes**  
-*Prepared for Operating Systems Lab / Exam Review*
+## How to Run
 
+### 🔹In you root directory, where trigger.sh is present, run:
+
+```c
+chmod u+x trigger.sh
+```
+
+This command elevates the permission of trigger.sh so that it can be be executed.
+
+### 🔹 Then run:
+
+```c
+./trigger.sh
+```
